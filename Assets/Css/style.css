@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #ffffff;
+    height: 100vh;
+}
+.editor{
+    background-color: #1E293B;
+    color: white;
+}
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      background: #111827;
+    }
+    .tabs button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      background: #1f2937;
+      color: #f9fafb;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .tabs button.active {
+      background: #2563eb;
+      color: #fff;
+    }
+    .tabs button:hover {
+      background: #374151;
+    }
+
+    /* Code areas */
+    .tab {
+      flex: 1;
+      display: none;
+      flex-direction: column;
+      height: 80vh;
+    }
+    .tab.active {
+      display: flex;
+    }
+    textarea {
+      flex: 1;
+      margin: 8px;
+      padding: 10px;
+      background: #0f172a;
+      color: #f9fafb;
+      border: 1px solid #374151;
+      border-radius: 6px;
+      font-family: monospace;
+      font-size: 14px;
+      resize: none;
+    }
+    /* Buttons */
+    .controls {
+      display: flex;
+      padding: 8px;
+      background: #111827;
+      gap: 8px;
+    }
+    .controls button {
+      flex: 1;
+      padding: 8px;
+      border: none;
+      border-radius: 6px;
+      background: #2563eb;
+      color: #fff;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .controls button:hover {
+      background: #1d4ed8;
+    }
+    /* Right side - Preview */
+    .preview {
+      flex: 1;
+      background: #fff;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }

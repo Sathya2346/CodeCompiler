@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Frontend Compiler</title>
+    <!-- Bootstrap Css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Custom Css -->
+    <link rel="stylesheet" href="/Assets/Css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col editor">
+                <!-- Tabs -->
+                <div class="tabs">
+                    <button class="active editBtn1" onclick="showTab('html')">HTML</button>
+                    <button class="editBtn1" onclick="showTab('css')">CSS</button>
+                    <button class="editBtn1" onclick="showTab('js')">JavaScript</button>
+                </div>
+                <!-- HTML Editor -->
+                <div id="htmlTab" class="tab active">
+                    <textarea id="htmlCode"><h1>Hello World!</h1></textarea>
+                </div>
+                <!-- CSS Editor -->
+                <div id="cssTab" class="tab">
+                    <textarea id="cssCode">h1 { border:2px solid orange; } </textarea>
+                </div>
+                <!-- JS Editor -->
+                <div id="jsTab" class="tab">
+                    <textarea id="jsCode">alert("Hello!")</textarea>
+                </div>
+
+                <!-- Controls -->
+                <div class="controls">
+                    <button onclick="runCode()">Run</button>
+                    <button onclick="clearCode()">Clear</button>
+                </div>
+            </div>
+            <div class="col preview">
+                <!-- Output Preview Section -->
+                <iframe id="output" frameborder="2"></iframe>
+            </div>
+        </div>
+    </div>
+    <!-- Custom Js -->
+    <script src="/Assets/Js/script.js"></script>
+    <!-- Bootstrap Js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
